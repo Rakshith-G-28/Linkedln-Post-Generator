@@ -10,7 +10,7 @@ async function getDataBack() {
     
   try{ 
 
-     let res = await fetch("http://localhost:3000/",{
+     let res = await fetch("https://linkedln-post-generator-1.onrender.com/",{
 
         method : "POST",
         headers : {
