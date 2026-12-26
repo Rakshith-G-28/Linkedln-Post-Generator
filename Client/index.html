@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Post Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>LinkedIn Post Generator</h1>
+            <p>Turn your ideas into engaging LinkedIn posts with AI.</p>
+        </header>
+
+        <main>
+
+            <section class="input-section">
+                <label for="prompt">What would you like to write about?</label>
+
+                <textarea
+                    id="prompt"
+                    placeholder="Example: Importance of learning DSA..."
+                    rows="5"
+                ></textarea>
+
+                <button id="generateBtn">
+                    Generate Post
+                </button>
+            </section>
+
+            <section class="output-section">
+                <div class="output-header">
+                    <h2>Generated Post</h2>
+
+                    <button id="copyBtn" class="copy-btn">
+                        Copy Post
+                    </button>
+                </div>
+
+                <div id="output" class="output-box">
+                    Your generated LinkedIn post will appear here...
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Powered by Gemini AI</p>
+        </footer>
+
+
+    </div>
+<script src="app.js"></script>
+
+   
+</body>
+</html>
